@@ -2,9 +2,9 @@
 
 import "./App.css";
 import { Button, buttonVariants } from "./components/ui/button";
-import Login from "./pages/login";
-import Navbar from "./components/Navbar";
-import HeroSection from "./pages/student/heroSection";
+import Login from "./pages/Login.jsx";
+import Navbar from "./components/Navbar.jsx";
+import HeroSection from "./pages/student/HeroSection";
 import { createBrowserRouter } from "react-router-dom";
 import MainLayout from "./Layout/MainLayout";
 import { RouterProvider } from "react-router";
